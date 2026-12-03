@@ -257,6 +257,10 @@ The analytical CSV files and BI tables are generated automatically in the `outpu
 
 This academic portfolio project was revised with AI assistance to improve methodology, reproducibility and documentation.
 
+
+- Original source: [Marketing Campaign Performance Dataset — Kaggle](https://www.kaggle.com/datasets/manishabhatt22/marketing-campaign-performance-dataset), by manishabhatt22.
+- Full dataset matching and redistribution permissions remain unverified.
+
 ---
 
 ## Executive Summary
