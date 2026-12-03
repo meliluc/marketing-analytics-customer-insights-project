@@ -259,9 +259,15 @@ This academic portfolio project was revised with AI assistance to improve method
 
 ---
 
+## Executive Summary
+
+[Download the Executive Summary (PDF)](reports/marketing_analytics_executive_summary.pdf)
+
+--- 
+
 ## Author
 
-**Melina Lucero**
+**Melina Lucero Antonietti**
 
 Digital Marketing & Analytics Specialist
 
