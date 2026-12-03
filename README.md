@@ -1,4 +1,7 @@
 
+![Marketing Analytics & Customer Intelligence](assets/marketing_cover.webp)
+
+
 # Marketing Analytics & Customer Intelligence
 
 ### Case Study 03 | End-to-End Marketing Analytics
